@@ -4,7 +4,7 @@ A local Python terminal application for Instagram messaging workflows. This is *
 
 ## Terminal UI
 
-The app uses an interactive terminal interface rather than a web dashboard. Its visual style follows the supplied reference: a dark terminal, bold neon-red Instagram Agent heading and borders, a live status/log panel, a right-side initialization checklist, and a compact monitoring/status bar. The screenshot below is a redacted reference; personal email and local machine paths have been obscured.
+The app uses an interactive terminal interface rather than a web dashboard. Its visual style follows the supplied reference: a dark terminal, bold neon-red Instagram Agent heading and borders, a live status/log panel, a right-side initialization checklist, and a compact monitoring/status bar. The screenshot below is the supplied terminal UI reference, including its package/setup output and initialization checklist.
 
 ![Instagram Agent terminal UI reference](assets/terminal-ui-reference.jpg)
 

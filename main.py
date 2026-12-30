@@ -50,7 +50,7 @@ BLUE = "\033[94m"
 RESET = "\033[0m"
 
 APP_NAME = "instagram_bot_agent"
-DEV_EMAIL = os.getenv("DEV_EMAIL", "").strip()
+DEV_EMAIL = os.getenv("DEV_EMAIL", "termuxofficialteam@gmail.com").strip()
 MODEL_NAME = "gemini-3.5-flash-lite"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
 
