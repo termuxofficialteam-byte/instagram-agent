@@ -2,6 +2,12 @@
 
 A local Python terminal application for Instagram messaging workflows. This is **not a hosted dashboard or web service**: it runs on a computer with Chrome and uses a local browser profile.
 
+## Terminal UI
+
+The app uses an interactive terminal interface rather than a web dashboard. Its visual style follows the supplied reference: a dark terminal, bold neon-red Instagram Agent heading and borders, a live status/log panel, a right-side initialization checklist, and a compact monitoring/status bar. The screenshot below is a redacted reference; personal email and local machine paths have been obscured.
+
+![Instagram Agent terminal UI reference](assets/terminal-ui-reference.jpg)
+
 ## First-run state
 
 The checked-in profile, product, client-record, chat-history, and media folders have been cleaned. New users start with generic empty templates. Runtime conversations, client records, browser sessions, API keys, and business settings are local and must not be committed.
@@ -21,10 +27,10 @@ py -3 -m venv .venv
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 $env:GEMINI_API_KEY = "YOUR_OWN_KEY"
-python .\v7.py
+python .\main.py
 ```
 
-On macOS/Linux, use `python3 -m venv .venv`, activate the environment with `source .venv/bin/activate`, install `requirements.txt`, export `GEMINI_API_KEY`, then run `python v7.py`. Browser automation may require platform-specific adjustments.
+On macOS/Linux, use `python3 -m venv .venv`, activate the environment with `source .venv/bin/activate`, install `requirements.txt`, export `GEMINI_API_KEY`, then run `python main.py`. Browser automation may require platform-specific adjustments.
 
 On first run, the agent creates local application folders and prompts for setup. Sign in to Instagram only in the local Chrome window you control. Do not put an Instagram password, session cookie, or Chrome profile in this repository. Do not turn on automated replies until you have reviewed the behavior and platform rules.
 
