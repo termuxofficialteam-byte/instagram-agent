@@ -1,0 +1,95 @@
+conv054_1	Hello dad is this you 
+conv054_2	Hi Tom - yes it is
+conv054_1	hold on I cant see your message
+conv054_2	So you are coming back here on Friday.
+conv054_1	yes I will be 
+conv054_2	I'm guessing you are getting the train.
+conv054_1	although I am getting a train which goes past oxford 
+conv054_1	one of my edinburgh friends will be o
+conv054_2	o ??
+conv054_1	one of my edinburgh friends will be in oxford on that day and has asked me whether I want to visit them for a while in the afternoon
+conv054_1	so I may actually be back a while later than I thought if I stop there for a while 
+conv054_2	OK so you won't be back till late then.
+conv054_1	I was going to ask you whether you could ask grandmum if she can come on saturday instead 
+conv054_1	yes it wont be until later 
+conv054_2	Why Saturday?
+conv054_1	well it doesnt really have to be saturday but I thought you said she would be there on Friday so really just another day
+conv054_1	I would like to be around to see her when she is there but I dont know if i will be on Friday 
+conv054_2	That's fine. I asked if she wants to come over sometime next week so it will either be Saturday or Sunday.
+conv054_2	Wasn't planning on it being Friday.
+conv054_1	okay thats good 👍
+conv054_1	has there been anything else going on at home recently 
+conv054_1	are you still there? 
+conv054_2	Sophie showed us the locket you had got for Grandmum.
+conv054_2	she was here yesterday.
+conv054_1	oh I just got the message 
+conv054_1	yes it is a nice locket isnt it. 
+conv054_2	Yes - and especially with the picture inside.
+conv054_1	I think she will appreciate that more than any other present we could have gotten 
+conv054_1	I am getting people christmas presents this year 
+conv054_1	only in our immediate family though 
+conv054_2	You don't need to get me anything much.
+conv054_1	well is there anything small you can recommend that you want so that I don't get you something random 
+conv054_2	How about something scottish.
+conv054_2	Tartan Socks !!
+conv054_1	well I did think of that. What like a highland cow? or bagpipes? or a woolly hat that says "I love Scotland"
+conv054_2	Ha ha ha.
+conv054_2	Yes - any of those
+conv054_1	well probably not the bagpipes 
+conv054_2	OK
+conv054_1	I will get you something like that anyway 
+conv054_2	I'm preparing for your return.
+conv054_2	I got more tins of tuna in sunflower oil.
+conv054_1	oh thats good, thank you. 
+conv054_1	I suppose the main thing is the cheese and milk 
+conv054_2	yes - we always have that.
+conv054_2	and porridge
+conv054_1	Also, I know sophie is coming round to have christmas dinner with us 
+conv054_1	apparently she has opinions about what meat we should have 
+conv054_2	yes there will be a few of us.
+conv054_1	thats good, are you thinking of doing turkey and pigs in blankets 
+conv054_2	She asked for orange and cranberry glazed gammon!!
+conv054_1	yes I heard something like that too. if she will cook it and bring it then that's fine 
+conv054_2	yes - but I'll stick to what I know.
+conv054_1	will you be doing the usual red cabbage thing you do at christmas 
+conv054_2	Almost certainly - its always popular.
+conv054_2	do you want brussels sprouts?
+conv054_1	yes thats good. Anyway, mum mentiuoned that you like Edinburgh and want to visit again 
+conv054_2	Yes - possibly February.
+conv054_2	If you are free it would be great.
+conv054_1	Yes that would be good, do you think there are things in Edinburgh that you missed last time 
+conv054_2	but don't want to interrupt your studying.
+conv054_2	great.
+conv054_1	No well that should be fine, I think even if you visit in term time I could possibly find a few days in a row when I can make myself free
+conv054_1	the only thing next term is that I will have the extra time constraint of teaching 
+conv054_2	yes - I'm guessing there's no such thing as half term for you.
+conv054_1	By the way, if you come to visit me when I am in term time you will have to get a travelodge or something but that should be okay
+conv054_2	so you are doing teaching now?
+conv054_2	Yes - no problem.
+conv054_1	Well no I am not doing the teaching yet but I will start after christmas 
+conv054_1	they have to give us some training. and to start it will only be some basic helping the 1st year undergraduates 
+conv054_2	Are you looking forward to it.
+conv054_1	Yes I think so. It will be a bit of extra money and good experience for the future but I dont want to be put on the spot and asked something 
+conv054_1	I dont know !
+conv054_2	I wouldn't worry about that too much.
+conv054_2	Just be honest and say 'I dont know'
+conv054_2	but I'll find out.
+conv054_1	No, well in any case it will be good for me to do it even if it doesn't go perfectly 
+conv054_1	I will be meeting my supervisor tomorrow to have our last meeting before I come back for Christmas
+conv054_2	I do online training occasionally as part of my job.
+conv054_1	Yes I have seen you lead the calls sometimes 
+conv054_2	mostly it goes well - but sometimes not.
+conv054_2	and I just put it down to experience.
+conv054_2	hope your meeting tomorrow goes well.
+conv054_2	an end of term assessment!!??
+conv054_1	Yes that's probably the case. I think it will be alright as to begin with the responsibilities are quite low 
+conv054_1	no I dont have assessments like that. Although I think he will be grilling me about what I have done and making sure he asks me to do enough work when I am at home over christmas
+conv054_2	Yes - I was expecting you to continue your studies while you are here.
+conv054_1	well I eont be doing loads but I think the work load is high and there is a lot of progress I need to make before I go into the 2nd year so I will keep a steady work pace going 
+conv054_1	I think thats how I work best, not to go crazy in term and then take a long break of doing nothing but to keep a steady work pace the whole time 
+conv054_2	OK whatever's best for you.
+conv054_1	Anyway dad I need to go now 
+conv054_1	thanks for chatting and doing this with me 
+conv054_2	OK - see you Friday.
+conv054_1	I will speak to you soon or see you when I get home 👍👍
+conv054_2	👍👍👍👍 bye for now.

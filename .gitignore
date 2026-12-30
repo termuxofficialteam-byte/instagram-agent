@@ -1,0 +1,33 @@
+# Python and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Local Chrome/Instagram session profiles
+chrome-profile/
+instagram-profile/
+user-data/
+
+# Runtime conversations, customer records, business identity and account data
+instagram_bot_agent/1_Normal_Chat/*
+!instagram_bot_agent/1_Normal_Chat/README.txt
+instagram_bot_agent/2_Business_Profile/*
+!instagram_bot_agent/2_Business_Profile/README.txt
+instagram_bot_agent/3_Product_List/*
+!instagram_bot_agent/3_Product_List/README.txt
+instagram_bot_agent/4_Client_Records/*
+instagram_bot_agent/Media/**/*
+instagram_bot_agent/chat_registry.json
+instagram_bot_agent/bot_reply_memory.json
+instagram_bot_agent/_system/owner_debug.txt
+instagram_bot_agent/_system/connector.txt
+instagram_bot_agent/_system/feeding_index.json
+instagram_bot_agent/_system/business_config.json
+instagram_bot_agent/_system/business_config_history.json
+instagram_bot_agent/3_Product_List/orders.xlsx

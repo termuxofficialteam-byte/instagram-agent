@@ -1,0 +1,91 @@
+conv004_1	hey 
+conv004_2	Hii
+conv004_1	How r u doing 
+conv004_2	I am doing well, thank you, how are you?
+conv004_1	how has ur day been? what have u been doing?
+conv004_2	not too bad, been working since morning. 
+conv004_2	how about you?
+conv004_1	I had gone to Glasgow 
+conv004_1	had yummy food 
+conv004_2	oh yeah, how was that?
+conv004_2	what did you do? 
+conv004_1	The food was actually really good, It was south indian food 
+conv004_2	oh so nice.
+conv004_1	yess
+conv004_2	what else did you do?
+conv004_1	Did u watch any videos recently that u found really interesting?
+conv004_1	that is all i did 
+conv004_2	the videos i saw before using this platform were hilarious not gonna lie. 
+conv004_2	btw, this platform is pretty nice, easy to use.
+conv004_1	veery convenient 
+conv004_2	yeah, its nice. 
+conv004_2	i have been trying to learn some coding since morning
+conv004_2	its so hard :(
+conv004_1	did u try watching videos on coding tht could possibly help u 
+conv004_2	a couple, but the best way i am learning is by practicing myself. 
+conv004_2	just took a break from that. 
+conv004_2	but its nice when you actually understand
+conv004_2	what is going on
+conv004_1	oh goooddd
+conv004_2	what is your plan for the rest of the day?
+conv004_1	i was recently watching videos on this post mail service scandal
+conv004_1	it was really interesting 
+conv004_2	what was it about?
+conv004_1	plan for the rest of the day is to studyyy
+conv004_1	sorry for the late reply 
+conv004_1	i got caught up with something imp 
+conv004_2	no worries
+conv004_1	SOO, the post mail service scandal is about the money in the THE post office getting misplaced or it showing that the money was out, while actually no money was gone from their account, and it was just a mistake in theor AI System
+conv004_1	BUT BECUZ of these things the employees have lost their jobs and stuff cuz they were blamed for stealing money 
+conv004_2	oh ahhaah, is that solved now?
+conv004_1	very interesting
+conv004_2	oh no
+conv004_2	but can they not be hired now?
+conv004_1	there is a law suit going on about it currently 
+conv004_1	so it hasnt completely been solved
+conv004_2	like, hired back?
+conv004_1	i mean this has been going on sicne a lottttttt of years 
+conv004_2	oh okay 
+conv004_1	so all those that were fired, their replacements were found alr 
+conv004_2	first time i am hearing of this
+conv004_1	so now, they cant fire those replacements in order to hire the old ones bck 
+conv004_2	really should start keeping up with news 
+conv004_1	so plausibly they will have to pay for compensation 
+conv004_1	yesss u should 
+conv004_1	well tbf i dont keep up with news's too 
+conv004_1	its just this one was blowing o the interent 
+conv004_1	internet*
+conv004_1	so i read through it 
+conv004_2	that is nice
+conv004_2	well, hopefully they can get their compensation
+conv004_2	AI has its downsides too
+conv004_1	AI does, but also it is a life saver
+conv004_1	it has saved so many ppl from things, yet drowned ppl too 
+conv004_2	yeah thats true
+conv004_1	what did u eat for lunch ? 
+conv004_2	i had a late breakfast so i am gonna have dinner straight
+conv004_2	skipped lunch todayu
+conv004_1	what is dinnrr
+conv004_2	i will have to cook something
+conv004_1	what r u planning on?
+conv004_2	cooking everyday is a pain not gonna lie
+conv004_2	might make chicken
+conv004_1	mhmmm yumm 
+conv004_1	i just packed food frm the place i had lunch 
+conv004_1	i packed chicken biryano 
+conv004_2	so convenient
+conv004_1	biryani*
+conv004_1	🤡🤡🤡
+conv004_2	oh dont tempt me
+conv004_1	😂😂😂😂
+conv004_1	it acc looksss superrrr delicious
+conv004_2	i think you should share it with me
+conv004_1	🤪u wish 
+conv004_1	guess u need to pay me for sharing it with u 
+conv004_2	hahaha not happening 
+conv004_1	anyways, i gotta go now, get bck to uni work
+conv004_2	as a good friend, you should just give free food to me ;)
+conv004_1	lmaooo not happening
+conv004_2	yeah samee, catch up with you later
+conv004_1	byeee
+conv004_2	bubye

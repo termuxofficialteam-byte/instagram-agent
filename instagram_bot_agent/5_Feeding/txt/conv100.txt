@@ -1,0 +1,39 @@
+conv100_1	HI
+conv100_2	Hello. How are you Friend
+conv100_1	Doing great. Do you remember yesterday the screenshot I shared on your watsapp page on a particular research?
+conv100_2	Yes I do.
+conv100_1	Yes. So this is it.
+conv100_1	Can you highlight a few things that the researcher wants us to do?
+conv100_2	Ummh. I know its chatting.
+conv100_1	Lets talk about pets. Do you have any pets at home?
+conv100_2	Yeah, I have a golden retriever named Milo. He is 3 now and basically runs the house. What about you?
+conv100_2	Hello are you online?
+conv100_1	YES
+conv100_1	*Yes
+conv100_1	No dog for me, but I have 2 cats, Luna and Katty who probably hate each other and will spend night chasing each other. How's Milo the dog.
+conv100_2	Hello
+conv100_1	Some problems of the internet
+conv100_2	Yes tell me
+conv100_1	I am saying that I have two cats that are great rivals
+conv100_1	infact they are great enemies
+conv100_2	You mean they are enemies. So how do they live together?
+conv100_1	I always lock them together and sit back to watch the arguement. But I hope one day things will be fine and they will get back together.
+conv100_1	Do you have such pets around you?
+conv100_2	I have a huge lazy dog too.
+conv100_2	He is always excited and happy to see me. But sometimes he is naughty and stubborn. One day he chewed my work ID and I had to explain to my manager why my ID looked like it had gone through a shredder. 
+conv100_1	Haha. That must be very interesting.
+conv100_1	So how did you handle the situation
+conv100_2	After all that I had to look for a new ID and secure it with a tough casing
+conv100_1	Yeah. That is permanent solution.
+conv100_1	I saw a photo of him on Facebook, and the dog looks healthy and handsome. I love his fur
+conv100_2	Sure. That is him. When I get his puppies, I'll call to pick some.
+conv100_1	Thanks. But I hope his puppies do not take after his stubborn character.
+conv100_1	This would cause alot of trouble.
+conv100_2	Let's hope so
+conv100_2	How's work today. 
+conv100_1	All is good, everything going on well. Thanks for the concern.
+conv100_1	What about you?
+conv100_2	I am also fine.
+conv100_1	I think we can end this conversation
+conv100_2	Yes. Let me log out. Thank you and have a nice day.
+conv100_1	You too.

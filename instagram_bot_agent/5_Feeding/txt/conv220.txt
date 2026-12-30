@@ -1,0 +1,80 @@
+conv220_1	Hi!
+conv220_2	Hey! How are you? 
+conv220_1	Im great and you? 
+conv220_1	Its a sunny day so Im extra happy
+conv220_1	😀
+conv220_2	It’s a lovely day for a walk, or even going to the beach!
+conv220_1	Yes indeed
+conv220_1	Have you seen the funny videos?
+conv220_2	Yes I have! 😂 what was your favourite?
+conv220_1	I liked the one witth 
+conv220_1	The girl eating the ice cream
+conv220_1	It was so cute and funny☺️
+conv220_2	Hahahahahaha yeah I did too
+conv220_2	I liked the scared dog video it was funny as well
+conv220_1	Yes same! I love dogs, are you dog or cat person?
+conv220_2	Definitely a dog person
+conv220_2	Do you like cats at all? 😅
+conv220_1	Nope I actually dont like cats😅 
+conv220_1	My mom got a dog, he’s so cute
+conv220_1	I cant wait to meet him
+conv220_2	Really?! Thats nice! What kind of dog is it? 
+conv220_1	Its a black maltese and he’s 3months old. She’s trying to train him
+conv220_1	Any suggestions? On how to train puppies
+conv220_2	Oh he’s so young!
+conv220_2	Patience is my main advice. Dogs are lovely but their training needs time
+conv220_2	And lots and lots of treats haha
+conv220_1	Yea I think thats good advice, I’ll tell her you said that hahaha
+conv220_1	Listen
+conv220_1	On another note
+conv220_1	Whats your favorite food? Anything you have in mind for dinner today?
+conv220_2	Hmmmmm
+conv220_2	I was feeling like having something that wont take too much time 
+conv220_2	Maybe a pasta? 
+conv220_2	Or ramen noodles? 
+conv220_2	What do you think?
+conv220_1	Yea and I feel like having sweet corn as well. I might make us a salad
+conv220_1	What have you been watching lately? Any good movie or series you suggest?
+conv220_2	Yummy yes! What kind of salad? 
+conv220_1	Maybe a tomato salad with some greens as I think we have some lettuce and cherry tomatoes 
+conv220_1	Did you have anything else in mind? 
+conv220_2	Oh yes sounds delicious, we can also add some Feta cheese 
+conv220_2	As for the series or movie, I think we should start something new
+conv220_1	Oh I forgot we have some feta, but lets make sure its still good ok?
+conv220_2	Yeah we should 👍🏼 
+conv220_1	Yea lets! What do you suggest we start watching?
+conv220_2	I should look for options, but mostly a comedy show or movie
+conv220_2	A light watch, as you say 😁
+conv220_1	Exactly what I was going to say, a light fun watch!
+conv220_1	Hahaha you read my mind
+conv220_2	Awesome! Ill look for options on Netflix or Disney + and we can decide together 
+conv220_1	Deal tonight we will decide at dinner
+conv220_2	I got my final grade today. 
+conv220_1	Oh really?! You didnt tell me
+conv220_1	For which class
+conv220_2	My dynamic legislation course,m
+conv220_2	Not the grade that I was hoping for, but not bad 
+conv220_1	Im sure you did great 😉 
+conv220_1	Im always proud of you
+conv220_2	Thank you ❤️🙏🏼
+conv220_2	On a brighter note, now I can enjoy my summer! 
+conv220_2	Anything in mind that you would like us to do this summer? 
+conv220_1	True! The best season of the year 
+conv220_2	I agree!
+conv220_1	I would love to go to the highlands and maybe the beach this week during the “heat wave”
+conv220_1	Anything u have in mind?
+conv220_2	I would prefer going to the beach. The highlands will be full of mosquitoes with the current hot weather. 
+conv220_1	Yea good point then lets try to go to the beach! 
+conv220_1	Tell me a little bit about your favorite country? 
+conv220_2	Ohhhh
+conv220_2	I think my favourite country to visit is the Netherlands 
+conv220_2	It has all what I like, a beach, nature, nive experiences, and nice restaurants! 
+conv220_2	What about you? 
+conv220_1	The Netherlands is amazing but my favorite country is Italy. I loved the people, food and the many options of activities. 
+conv220_1	It was also easy to get around to other cities 
+conv220_2	Ive heard that Italy is beautiful! I am looking forward to visit it with you!
+conv220_1	Anyway it was so nice chatting with you, I need to go finish some home chores❤️
+conv220_1	Yes lets plan our Italy trip very soon, maybe in autumn
+conv220_2	Same, good luck with your chores. See you! ❤️
+conv220_2	We sure will
+conv220_2	👍🏼

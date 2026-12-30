@@ -1,0 +1,91 @@
+conv121_1	Hi
+conv121_2	Hello
+conv121_2	Do you have a pet 
+conv121_1	Yes i do have a pet
+conv121_2	Which of the pet do you have ?
+conv121_1	I have both the cats and the dogs
+conv121_1	What about you?
+conv121_2	I have only dog 
+conv121_1	And what is his name
+conv121_2	Juncky
+conv121_1	And can you tell me about his behaviors and more
+conv121_2	He is playful 
+conv121_1	Oh! Wow that's so nice
+conv121_2	What are  the names of your pets 
+conv121_1	Well the name of the cat is rainbow while the dogs name is Shadow
+conv121_1	And some times they are so friendly while some times they used to tease other's 
+conv121_2	Oh! That's really amazing 
+conv121_1	And how about your own puppy did he use to disturb you while you want to rest
+conv121_2	Yes he did! unless if he was angry 
+conv121_2	That's when is hungry 
+conv121_1	That's so adorable 
+conv121_2	Do your pets disturb you 
+conv121_1	Well my own pets used to do the same but it depends on who is more hungry between the two of them 
+conv121_2	Amazing but do they fight each order ?
+conv121_1	The funny thing is that rainbow who was so small and she act like she's the leader of the house 😅
+conv121_2	Ahh! That means rainbow is the stubborn one 
+conv121_1	While the big boss "shadow" he's so calm and gentle and he's powerful and dangerous when it comes to guard
+conv121_1	Absolutely yes 😁 she's so stubborn 
+conv121_2	Ahh! I will definitely like this your shadow 
+conv121_2	That means you need to warn that rainbow 
+conv121_1	And he's also friendly with the people close to him
+conv121_1	She's the house leader for now 
+conv121_2	Ohh that's nice 
+conv121_2	Hey
+conv121_1	Hlo
+conv121_2	How are you 
+conv121_1	I'm doing good 
+conv121_1	And you
+conv121_1	Let's talk about our childhood memories 😄
+conv121_2	Am good 
+conv121_1	What can you share to me about your childhood memories 
+conv121_2	Ohh bro childhood was damn funny 
+conv121_2	During my childhood we play street football 
+conv121_1	And what are the experience did you learn 
+conv121_2	Do you know street football
+conv121_1	Oh! I like the name street football 😁
+conv121_2	I learnt alot 
+conv121_1	Well i know something about it 
+conv121_2	Its a ball we play on streets 
+conv121_2	Do want to know more about it
+conv121_1	I will be so pleased 😀 to here it
+conv121_2	Just like normal football but this is done in street 
+conv121_1	Oh! Wow 😅
+conv121_2	Children will gather and be share in to two 
+conv121_1	Men we miss our childhood memories 🥺
+conv121_2	Ohhh please alow me to forget that 
+conv121_1	Which means it's one player and one goalkeeper right 
+conv121_2	I feel like i want to be child again 
+conv121_2	Yeah but sometimes might be 3 players and a goalkeeper 
+conv121_1	There is a lot of fun moment in it 😒
+conv121_2	How about you chillhood gist me 
+conv121_1	Which means there are 4 players including the goalkeeper 
+conv121_2	Yes sure 
+conv121_1	Well my childhood memories it's not that something to cheer 
+conv121_2	Would you like to share with me 
+conv121_1	Well there was a time me and my friends we went to the river site to swim 😆
+conv121_1	Back then I don't know how to swim 
+conv121_2	Ohhh  bro how do you do 
+conv121_1	So when we got there i was the one holding the clothes 🤣
+conv121_2	Do you mean you just watch then swim
+conv121_2	???
+conv121_1	So after a short time swim one man from nowhere just arrive with kane in his hand
+conv121_1	Yeah actually i watch them swim 😂
+conv121_2	Ohhh please what happened then 
+conv121_1	I was the one who sees the man first and immediately i shout to the others so we can run for our lives 😂💔
+conv121_1	And there was a fat boy in the squad he really doesn't know how to run fast 😂
+conv121_1	And when the man came he suddenly catch that fat boy and give him one beautiful stroke of kane 🤣💔
+conv121_2	Hhhhh interesting 🤔 how did he cope to run
+conv121_2	Hhhh and you all ran away 
+conv121_1	That's totally right we just run for our lives 😁
+conv121_2	Thank you so much i enjoyed this your childhood story 
+conv121_1	And after some quite runs i suddenly stopped and give them there clothes to wear so that we can come back home 😄🏡
+conv121_1	I'm afraid that i have to go 
+conv121_2	Do you enjoy this moment too
+conv121_1	I have some unfinished things to do 😔
+conv121_1	Yeah i do enjoy this small moment 😉
+conv121_2	Yes i have some school assignments to attend 
+conv121_2	Thank you for your time
+conv121_1	That's right 👍
+conv121_1	Then good bye 👋🫂
+conv121_2	Bye

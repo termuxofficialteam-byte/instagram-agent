@@ -1,0 +1,40 @@
+conv099_1	Hii
+conv099_2	How are you doing today 
+conv099_1	I’m good and you 
+conv099_2	Im fine
+conv099_2	Hows yoir dog
+conv099_2	Hope they are good
+conv099_1	Yes I went to the store yesterday to get them food 
+conv099_1	But one is already feeling down 
+conv099_2	Ohh sorry for that  hows it now
+conv099_2	What have you done about this so far 
+conv099_1	Thank you 
+conv099_1	I bought some drugs and all
+conv099_1	Asides 
+conv099_1	How are your siblings 
+conv099_1	Are they good !!?
+conv099_1	How about Peter now
+conv099_1	Is he out of hospital??
+conv099_2	Ohh thats cool
+conv099_2	My siblings are doing fine 
+conv099_2	Yes they are good
+conv099_2	Peter u
+conv099_2	Is feeling better 
+conv099_2	But he's still at the hospital 
+conv099_1	Ohhh okay good 
+conv099_1	My regards to him 
+conv099_1	He should take care 
+conv099_1	What about the business you discussed with  me yesterday 
+conv099_2	Yes he will hear
+conv099_2	I also have been thinking abour it
+conv099_2	I think of going for the first one
+conv099_2	That would bring us more income you get
+conv099_2	So that's it so far
+conv099_1	Okay that would make sense 
+conv099_1	So how do we go about the payment 
+conv099_1	I will also look for my part you get 
+conv099_1	I don’t just know the best time for us to go about it 
+conv099_1	I wanna do something now 
+conv099_1	We gonna talk later 
+conv099_2	Okay no problem 
+conv099_2	We talk later

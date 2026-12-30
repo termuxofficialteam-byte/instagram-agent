@@ -1,0 +1,37 @@
+conv116_1	Hey
+conv116_2	Hello 
+conv116_1	How are you doing 
+conv116_1	How was the school 
+conv116_2	Am fine how was your school 
+conv116_1	The school was so nice
+conv116_2	That's great!
+conv116_1	How about your exams 
+conv116_2	Exams was so nice 
+conv116_1	That's great 
+conv116_2	And how was your exams 
+conv116_1	Well my own exams will be held after holiday 
+conv116_1	And i am looking forward the get good results 
+conv116_2	Ok that means you have more things ahead 
+conv116_1	Actually yes!
+conv116_2	So you need to read hard and prayer harder 
+conv116_1	And the some of the courses are so complicated 
+conv116_1	And this is my second year in the school 
+conv116_2	There's this proverbs that says " nothing good comes easy " so you have to work for it 
+conv116_1	And i am looking forward the have some serious friends 
+conv116_2	Ohh sorry but my advice is just schedule your reading time 
+conv116_1	Well thank you for this morah
+conv116_1	I will tide my belt and read so hard 
+conv116_1	And pray at the end 🙏
+conv116_2	You welcome if you planned and read well you shall pass then 
+conv116_1	And you mean i have to schedule it from now on
+conv116_2	That how it work read and pray 
+conv116_2	Yes you have to since time is against you 
+conv116_2	Do you have any course that seems complex to you 
+conv116_1	And i have some courses that need more time than the others
+conv116_2	Describe to me what the courses are all about 
+conv116_1	The one of them is called C_ Programming Language 
+conv116_1	The course is all about programming and coding 
+conv116_2	Ohh that one use some book at the library it will help you through 
+conv116_2	And just follow the scheme for the course 
+conv116_1	Well that's a good idea and the school library was under construction now because of some weather changes 
+conv116_2	Ok just that's quite ok 

@@ -1,0 +1,21 @@
+conv103_2	Hello John 
+conv103_1	Hello Dayan
+conv103_1	It is good to have you on this special platform ☺️
+conv103_2	Same here. It's feel really different here though 
+conv103_1	Not really though 
+conv103_2	So, how are you?
+conv103_1	I'm good. Thank you
+conv103_2	So, what would you want us to talk about
+conv103_1	Let's talk about everything 😉
+conv103_2	Let's talk about our childhood then
+conv103_1	You know i didn't have a good childhood. So, I'm just gonna say few things i found as fun then 
+conv103_2	Alright 
+conv103_2	There's no problem, bring it on
+conv103_2	I want you to tell me you most favourite experience ever 
+conv103_1	Okay, I'm just gonna say few i could remember 
+conv103_1	One of my most memorable childhood experiences was learning how to ride a bicycle. I remember waking up early on a Saturday morning while the streets were still quiet. My father held the back of the bike seat as I tried to balance. At first, I kept falling and scraping my knees, and I almost gave up because I felt embarrassed and frustrated. But he encouraged me to keep trying. After many attempts, something suddenly clicked. I started pedaling without realizing my father had already let go. For a few seconds, I was riding completely on my own. The wind on my face and the excitement in my chest made me feel free and proud in a way I had never felt before. A few moments later, I crashed into a bush, but instead of crying, I laughed. That day taught me that failing a few times is part of learning something new. Even now, I still remember the joy and confidence I felt during that small but important childhood moment.
+conv103_2	Wow! That's quit interesting 
+conv103_1	Wish i could hear yours, but i don't have much time. We will talk later, okay 
+conv103_2	Okay
+conv103_2	Bye 
+conv103_1	Bye!

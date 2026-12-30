@@ -1,0 +1,76 @@
+conv027_1	hi
+conv027_1	Hi
+conv027_1	How are you?
+conv027_2	Hi
+conv027_2	Iam fine
+conv027_2	How are you 
+conv027_1	I am good! 
+conv027_2	Where are you from ?
+conv027_1	Did you watched the reels? 
+conv027_2	Yess
+conv027_2	How's life going?
+conv027_1	Tiktok is so cool 
+conv027_2	Ya... Its banned in India. Saw it after 3years 
+conv027_2	What do you do ?
+conv027_1	What did you saw in reels ?
+conv027_2	I saw two reels on cats.. one on a baby and the other on some prank 
+conv027_1	Haha
+conv027_1	Babies are so cute 
+conv027_1	I love animals you know as well 
+conv027_2	What about your reels ??
+conv027_1	I have a pet as well 
+conv027_2	Ya. You are a wonderful human being 
+conv027_1	The cat video which I saw was particularly cute 
+conv027_1	What about you? 
+conv027_1	Which video did you liked the most?
+conv027_2	The baby 
+conv027_2	And the dog wala video 
+conv027_2	The video of thd bBy was really cute
+conv027_2	Hi
+conv027_1	??
+conv027_1	??
+conv027_2	Hi
+conv027_1	I think sth is wrong about the system 
+conv027_2	Aren't you getting my messages??
+conv027_1	I am unable to get the message 
+conv027_2	Ya, I dropped 2-3 texts and i don't think ki they got delivered 
+conv027_1	No
+conv027_1	They got missed 
+conv027_1	What’s up?
+conv027_1	U tell me?
+conv027_2	Yaa
+conv027_1	😑😑
+conv027_2	There's something terrible wrong with this.
+conv027_1	The system is slow! 
+conv027_2	Everything is good
+conv027_2	You tell me. We were talking about pets 
+conv027_2	What pet do you have ? And How old are they ?
+conv027_2	How many pets do you have ??
+conv027_1	How should I communicate?
+conv027_2	As in ??
+conv027_2	Hi
+conv027_1	????
+conv027_1	God !
+conv027_1	I think the system is slow 
+conv027_1	Messages are not coming! 
+conv027_2	Same here
+conv027_2	Well, What are you doing now ??
+conv027_1	Bro this is slow 
+conv027_1	I am not getting messages 
+conv027_2	Sane here 
+conv027_1	Hi?!?!
+conv027_2	Hii
+conv027_2	Iam here
+conv027_1	I think this is slow 
+conv027_2	Obviously it is slow
+conv027_1	I guess we are about to complete 15 mins 
+conv027_2	Oh
+conv027_2	Thats the longest 15mins 
+conv027_2	Even slower than 2G network 
+conv027_2	God
+conv027_2	Hii
+conv027_1	??
+conv027_1	Time over 
+conv027_1	Bye!
+conv027_2	Are you sure ??
+conv027_2	Okay Byee

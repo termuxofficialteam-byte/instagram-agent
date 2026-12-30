@@ -1,0 +1,44 @@
+conv083_1	Hi Ben
+conv083_2	Hello Lizzy 
+conv083_1	Hope you are good today
+conv083_2	Am doing good and you 
+conv083_1	I am bored, can we chat up to unwind?
+conv083_1	I am also good,just bored
+conv083_1	How has your weekend been?
+conv083_2	Oh really ok am with you 
+conv083_1	Great!
+conv083_2	My weekend is good 
+conv083_1	I was at the ice cream store on Friday evening 
+conv083_2	Okay and?
+conv083_1	I got to know about the place through a friend
+conv083_1	And it was a nice place to be
+conv083_2	Not bad
+conv083_2	Really tell me more 
+conv083_1	I love the environment and the ice cream varieties they have
+conv083_1	I ended up taking 3 variants cause I spent over 2 hrs there
+conv083_2	Nice one then and did you want to take me there?
+conv083_2	Really, that means you really enjoy your self en
+conv083_1	It depends on you,if you will like to hangout one of these days
+conv083_1	It's actually a great place to relax
+conv083_2	And what is special about the place
+conv083_1	Nothing much,just that, they sell rich taste ice cream 
+conv083_2	Really that is not bad then and means we can really have time to talk more
+conv083_1	Wassup about the pet you are trying to buy
+conv083_2	I will like to taste that then
+conv083_2	Am getting it at the end of the month 
+conv083_1	I bet you will enjoy it
+conv083_2	I will appreciate it?
+conv083_1	Oh! At the end of this month,nice
+conv083_2	End of the month yes
+conv083_1	Which do you intend buying: Cat or pup?
+conv083_2	Pup have already told you 
+conv083_1	Great! Have you made up your mind on the colour?
+conv083_2	Yes black 
+conv083_1	Black,Okay
+conv083_1	Can we fix our hangout time anytime this week?
+conv083_2	Okay i will like to be there 
+conv083_1	Aiit! We will catchup. Thank you for your time. I am lively now
+conv083_1	🤗
+conv083_2	Appreciate chatting with you 
+conv083_1	😀
+conv083_2	Enjoy your self 

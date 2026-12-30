@@ -1,0 +1,55 @@
+conv219_1	Hi
+conv219_2	Hi stella
+conv219_1	Hope you are Good today
+conv219_1	I had a very bad day yesterday 
+conv219_2	Yes i do
+conv219_2	How 
+conv219_1	It happened I was questioned by my boss at work 
+conv219_1	Due to an oversight from a junior colleague 
+conv219_2	What about it
+conv219_1	Which my boss said I ought to have detected 
+conv219_2	Really 
+conv219_1	I wasn't happy about it because it should not have happened 
+conv219_1	If I had looked closely
+conv219_1	Though I took the blame,but, spoilt my day
+conv219_2	Okay
+conv219_1	Anyways! What will you be doing today after the close of work?
+conv219_2	Take heart 
+conv219_1	OK thanks Buddy!
+conv219_2	Am free 
+conv219_1	Sup about today can we cat
+conv219_1	Can we catch up
+conv219_1	Later in the day at the park
+conv219_2	For sure
+conv219_1	Cool
+conv219_1	I will be coming with Jack, the guy I told you about
+conv219_1	Is that OK by you?
+conv219_2	Good then 
+conv219_1	😜🤪
+conv219_1	He wil lile to meet you
+conv219_2	Of course 
+conv219_1	So we can all get to take ice cream together
+conv219_1	Oh! Let's I forget, how is Parker?
+conv219_2	Really that is great then at that new place you told me about 
+conv219_1	Yea🫶
+conv219_2	Parker is okay 
+conv219_1	Perfect! Is he fully recovered from the injury 
+conv219_2	Almost Stella 
+conv219_1	I think I will try to see him this weekend, hopefully 
+conv219_1	Good to hear! That means he has not resumed school 
+conv219_2	He will really appreciate it 
+conv219_2	Yes
+conv219_1	Got it
+conv219_1	I will also like to bring my pet along 
+conv219_1	So that he could see the vet
+conv219_2	Okay 
+conv219_1	He has an appointment 
+conv219_1	Let's see how it goes right!
+conv219_2	Who you mean parker
+conv219_1	No. My pet
+conv219_2	Of course Stella 
+conv219_1	Good. Thanks
+conv219_2	So we meet at the park after work 
+conv219_1	Yea Buddy💕
+conv219_2	Okay till then
+conv219_2	Take care and be careful friend

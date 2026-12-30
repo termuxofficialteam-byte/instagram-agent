@@ -1,0 +1,76 @@
+conv096_1	Hello bro 👋🏽
+conv096_1	Are you active?
+conv096_2	Yeah 
+conv096_2	Hello fam
+conv096_1	So i was trying to create an app and deploy using chatgpt, GitHub and any other free sources available 
+conv096_1	Any ideas to help me get through this easily...
+conv096_1	You know it's my first time 🫴🏽
+conv096_2	I think there's CreateOs, it's one of the trending deployment options created by. NodeOPs team
+conv096_1	Really
+conv096_2	It's quite simple, to start up and user-friendly too
+conv096_1	So how does it work?
+conv096_2	Yeah,all you need is an email, and a GitHub account to start creating your app for Ideas to real application 
+conv096_1	I created a GitHub account already...
+conv096_1	So how do i get on the CreateOs app you mentioned?
+conv096_2	Sign in with your email, link your GitHub account to help easy deployment, you will receive free  credit, , all you have to do next is give it the prompt of tge application you have in mind 
+conv096_1	Cool
+conv096_1	I'll check it out as soon as I'm back home 
+conv096_2	Search for NodeOPs on X, i think that's the fastest way to get to them
+conv096_1	Stepped out for a bit
+conv096_1	Like i get a link straight from their X handle?
+conv096_2	Better, but here is the caught, unlike traditional deployment that you have to switch different applications to build one app , with CreateOs you have all the environment prepared from deployment to building all in one work space 
+conv096_2	There's a link from on their recent pinned post 
+conv096_1	Okayyyyyy
+conv096_1	So I'm thinking of having Chatgpt tailor my codes and ill edit om my VScode...
+conv096_1	I just want to test this out for a start 
+conv096_1	You've used this NodeOps before right?
+conv096_2	Chatgpt can help with the code, just tell it what you want to build but you still need to edit some of the codes so your application can function properly 
+conv096_2	Yeah i deployed my first project early last year 
+conv096_2	It was a gaming application though traditional i would have spent a whole day or even more, just to get it up and running but i did it within how many minutes 15-30 minutes 
+conv096_1	That's really cool 
+conv096_1	Who would believe this 😂
+conv096_1	That we we had dreams of becoming doctors 
+conv096_1	And today we are dev-ing 😂
+conv096_1	Crazy bro 🤣
+conv096_2	Real,but if you still look at it from an angle we are still doctors although 😂 back end and front end  doctors 
+conv096_1	🤣🤣🤣🤣🤣🤣
+conv096_2	Which application do you have in mind to build?
+conv096_1	Well I'm more if the front end bro
+conv096_2	I just vibe code this day's for fun 😂
+conv096_1	I'm thinking of a finance app that can facilitate transactions and still bridge crypto..
+conv096_1	Imagine having one app on your phone for usd and usdt 😂
+conv096_2	What's the story behind it?
+conv096_1	That's alot of plugins though 🤣🤣🤣
+conv096_1	Well, yunno I've been dabbling in and out of crypto, especially with the web3 boom from last 2years
+conv096_1	From my experience, you need a different app for every task
+conv096_2	True , i think one of the challenges people still face this days has to do with transactions and cross border payment, alot of people are still struggling 
+conv096_1	Yeah
+conv096_1	Buh i do know for one that it's gonna be one hell of a job 😂
+conv096_1	Scares the life outta me most times 🤣
+conv096_2	We saw significant result from both the crypto space and web3 space, but looking at this  Q1 do you still believe we will have same booming result as last year?
+conv096_1	I don't know, with the world economy dangling by its balls from the US-Iran war 😂😂
+conv096_2	You don't have to be sacred, just see it as if you want to solve a problem that has been stressing you 
+conv096_1	Yeahhh
+conv096_1	Now you sound like my shrink 🤣
+conv096_2	😂😂hell no
+conv096_1	🤣🤣🤣
+conv096_1	How's laura btw 😂
+conv096_1	Still going on dates?
+conv096_1	🤣🤣🤣
+conv096_2	Nahh 😂 left love alone, i am still healing. How about you? 
+conv096_1	Well single life feels good atm 😄
+conv096_1	Not ready to get smudged again 🤣😹
+conv096_2	😂 don't do that what's the worst that could happen c'mon man 😂
+conv096_2	Go out there and enjoy being loved again 
+conv096_1	Well, I kinda met someone 
+conv096_1	Baging body 🥵
+conv096_1	Hot as hell and sweeter than vanilla 🤣
+conv096_2	Now you are talking 😂
+conv096_1	Make an old boy wanna fall in love 🤣😹
+conv096_2	Have seen that line somewhere before 😂 it never ends well fam
+conv096_1	🤣🤣🤣🤣😂
+conv096_1	Aiiit bro...talk to you later 
+conv096_1	Something i need to take care of ASAP 
+conv096_1	I'll hit you up as soon as I'm done
+conv096_2	Alright Stay blessed fam 
+conv096_1	✌🏽

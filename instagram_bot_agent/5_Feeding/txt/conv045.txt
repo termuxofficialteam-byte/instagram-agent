@@ -1,0 +1,137 @@
+conv045_1	Hello!
+conv045_2	Hi 
+conv045_2	What is your name
+conv045_2	Oh hi Ainslie
+conv045_2	How was your day
+conv045_1	Hi Vlad!
+conv045_1	Pretty good
+conv045_1	Math lecture was good - the lecturer is really nice
+conv045_1	Did you have anything else today?
+conv045_2	Yeah I love our prof he is super easy to understand
+conv045_1	yeah, definitely
+conv045_2	He's quit passionate about his subject you can quit tell
+conv045_2	But yeah
+conv045_1	I need to review the lecture though
+conv045_1	Gotta work out what a rank actually i
+conv045_1	is
+conv045_1	and null space?!
+conv045_2	Yeah same I didn't understand that well
+conv045_1	Lots of reading to do this evening, then
+conv045_1	Should be good fun
+conv045_1	Are you doing anything more fun this weekend?
+conv045_2	No I already had a lot of fun yesterday going to the surf social and formula student social
+conv045_1	aha, makes sense
+conv045_1	I'm going to the apple store to try out the ski goggles
+conv045_2	Gotta do a lot of school work todat
+conv045_2	Oh that's sick
+conv045_2	Why would you go to Apple Store to buy ski goggles?
+conv045_1	it's the vision pro
+conv045_1	apple virtual reality
+conv045_2	No way 
+conv045_1	you can book a demo for free
+conv045_2	Are you gonna buy it?
+conv045_1	apparently it's really good
+conv045_2	Sick
+conv045_1	no, costs 3500.....
+conv045_2	Worthy investment 
+conv045_2	Just kidding
+conv045_1	hahahaha
+conv045_1	The guy at the cafe thought it was so cool I paid for my muffin with my watch
+conv045_2	Oh really lol
+conv045_1	perks of a pixel watch
+conv045_2	That's not new of a technology
+conv045_1	can do google pay
+conv045_2	Nice nice
+conv045_2	I have a Garmin but it can't do that
+conv045_2	You know Garmin?
+conv045_1	I do
+conv045_1	what do you use it for mainly?
+conv045_2	Nice nice 
+conv045_2	Running 
+conv045_1	good, good
+conv045_1	does it do strava?
+conv045_2	Yep, uploads to sträva automatically very useful
+conv045_1	ä?!
+conv045_1	hahahaha
+conv045_1	that's good
+conv045_2	lool I can't understand how u dud rhar
+conv045_1	I like using my watch for cycling directions; it buzzes when I have to make a turn
+conv045_2	Oh that's so useful
+conv045_2	Mine is too ancient to do thar
+conv045_1	ahhh
+conv045_2	What's it called
+conv045_1	it's nice to not have to pull out my phone all the time
+conv045_1	Google Pixel Watch
+conv045_1	got it new from ebay for 1/3 of the RRP
+conv045_2	What does RRP stand for
+conv045_1	"recommended retail price"
+conv045_2	Is it like original price
+conv045_1	fancy acronym
+conv045_1	yes
+conv045_2	Ah right
+conv045_2	What's the RRP for urs
+conv045_2	Mine is like 200 but I got it for free
+conv045_1	350 I think
+conv045_2	My dad got it for free I think 
+conv045_2	Oh sick
+conv045_1	for free, how?!
+conv045_1	that's great
+conv045_2	He actually was a tester for a Kitesurf app 
+conv045_1	what's kitesurf?
+conv045_2	it's kinda hard to describe 
+conv045_2	So you ride on a board, but your thrust comes from a kite that's connected to you with 4 lines
+conv045_1	mmm, like surfing but with a kite connected?
+conv045_2	The kite has like a shape of a small parachute
+conv045_2	Yeah exactly
+conv045_2	Anyways he was testing it on his Apple Watch 
+conv045_1	cool
+conv045_2	But the dev wanted to launch it on Garmin as well
+conv045_2	So he actually sent this Garmin for free to him
+conv045_1	oh, great
+conv045_1	I didn't know you could run other apps on Garmin
+conv045_2	But this Garmin processor is too slow for the app unfortunately so we got to keep it 
+conv045_2	Oh yeah right I forgot myself
+conv045_2	Maybe I could install some app like urs 
+conv045_2	That would buzz when I need to turn 
+conv045_2	How do you know which way to turn though when it buzzes
+conv045_1	sounds good
+conv045_1	how far do you usually run?
+conv045_1	you can look at the screen for directions
+conv045_2	Like 5k
+conv045_2	I'm gonna start practicing for 10ks 
+conv045_1	nice
+conv045_1	I also tend to do 5K
+conv045_2	Wanna do a pace of 4:45 per k
+conv045_1	done 10K a couple of times and it went well
+conv045_1	nice goal
+conv045_2	Nice nice I saw some of ur posts on Strava
+conv045_2	Sick
+conv045_2	Which one do u prefer
+conv045_1	that time was so fast 
+conv045_1	22 min for 5K insane
+conv045_1	I prefer 5K
+conv045_1	don't always have time for 10
+conv045_2	Mmm that's a funny reason not to do 10ks 
+conv045_1	really?
+conv045_2	We should run together some time
+conv045_1	alongside the fact that sometimes it's too much effort
+conv045_1	we should!!
+conv045_1	where?
+conv045_2	Meadows
+conv045_1	nice and flat
+conv045_2	Facts
+conv045_2	IS it close to ur flat
+conv045_1	avoid 6pm though, too many other runners running in packs and really fast
+conv045_1	close enough
+conv045_1	I like the canal as well
+conv045_2	Alrighty 
+conv045_1	also flat
+conv045_2	Oh that's true 
+conv045_1	you could go to all the way to Glasgow
+conv045_1	I'd like to do that by bike sometime
+conv045_2	Oh yeah that would be nice
+conv045_2	Alrighty mate gtg sorry, have to do some work
+conv045_2	bye bye
+conv045_1	Yeah, sometime when it's not raining
+conv045_1	Same here actually, gotta run to a lecture
+conv045_1	Bye!

@@ -1,0 +1,82 @@
+conv002_2	Hello 
+conv002_1	Hi
+conv002_1	Did you get my message
+conv002_2	Yes 
+conv002_1	Should we do the first cue question
+conv002_2	Yes
+conv002_1	Its about any funny and cute moments from childhood
+conv002_2	I don’t really have any funny or cute moments 
+conv002_2	But I had a happy childhood 
+conv002_1	im really glad
+conv002_2	What about u
+conv002_2	?
+conv002_1	im thinking 
+conv002_1	Lets do the second one about a fond memory
+conv002_1	Or like your first memorable experience
+conv002_1	Mine is throwing away my first baby bottle in the bin
+conv002_1	I was really attached to it
+conv002_2	LOL 
+conv002_2	Cute 
+conv002_2	A fond memory is when I bought my first car 
+conv002_1	Cool
+conv002_1	Next question is what festival/event did you like when you were young
+conv002_1	I liked Christmas the best
+conv002_2	Christmas 
+conv002_2	It’s fun and a wholesome time of the year 
+conv002_1	Yeah and there were lots of good activities to do at school
+conv002_1	We would make hot chocolate and watch the Polar Express and do lots of reindeer crafts
+conv002_2	Yes and Christmas concerts 
+conv002_1	Yep, those were really fun too
+conv002_1	I liked singing carols
+conv002_2	Your voice ain’t that good 
+conv002_1	HAHAHA 
+conv002_1	Fact
+conv002_2	Hehehegegeg 
+conv002_1	Favourite moment with your sibling?
+conv002_1	That's the next prompt
+conv002_1	Or things you can talk about for hours with them
+conv002_2	I can talk about lots of random topics with my siblings 
+conv002_2	Movies we enjoy movies and music 
+conv002_2	And finding good food 
+conv002_1	Okay, next: are you a cat or dog person?
+conv002_1	Dog person all the way
+conv002_2	Cat 
+conv002_2	I like cats they are independent 
+conv002_2	And clean 
+conv002_1	Dogs are loyal and friendly and loveable
+conv002_2	Do their own thing 
+conv002_1	I feel like cats can be too independent sometimes
+conv002_2	Dogs are cool they are more people animals 
+conv002_1	As if the don't wanna know you
+conv002_2	That’s true 
+conv002_2	But some cars are nice 
+conv002_1	Do you have a favorite type of dog?
+conv002_2	German Shepard 
+conv002_2	What about u
+conv002_1	I like German Shepherds too
+conv002_2	Wow 
+conv002_1	The babies are my favorite
+conv002_1	You know that
+conv002_2	I like Russian gray cats 
+conv002_1	Never heard of those
+conv002_2	They don’t shed too much either 
+conv002_2	And aren’t that moodyb
+conv002_1	Lol
+conv002_1	Fair
+conv002_1	How's your day been today?
+conv002_2	Good but it’s cold 
+conv002_2	How about u
+conv002_1	Yeah the weather's changed so fast
+conv002_2	It’s chilly
+conv002_1	I don't leave the house without mittens
+conv002_2	Yes layers I dress in lots of layers 
+conv002_1	I've been having lots of hot chocolate lately
+conv002_1	The Costa one is pretty good
+conv002_2	It’s nice a hot drink in a cold day 
+conv002_1	They put marshmallows and whipped cream on top
+conv002_2	I haven’t tried the Costa one 
+conv002_2	I’ll put it on my list !
+conv002_1	Good idea
+conv002_2	Ok gotta go 
+conv002_2	Talk later byeeee
+conv002_1	See you later byeee

@@ -1,0 +1,58 @@
+conv098_2	Hey Tommy
+conv098_1	Hi Aleena 
+conv098_1	Good to have you here
+conv098_2	What took you so long?
+conv098_1	Never mind
+conv098_1	How are you doing?
+conv098_2	I'm good. Thank you
+conv098_2	How do you see this platform?
+conv098_1	I even prefer this platform to some social media. I seem more confidential,
+conv098_2	I thought as much 
+conv098_2	Can you tell me one of your silly moments back then in your middle. Let's talk about it quickly.
+conv098_1	Are you there, Aleena?
+conv098_2	Can you tell me one of your silly moments back then in your middle. Let's talk about it quickly.
+conv098_1	Okay
+conv098_1	One of my naughtiest moments in school happened when I was in junior secondary school. My friends and I were always playful, especially during afternoon classes when everyone felt tired. One day, before our mathematics teacher entered the classroom, I drew a funny cartoon of him on the chalkboard with oversized glasses and wrote, “The King of Equations.” The whole class started laughing quietly. I thought I would erase it before he arrived, but suddenly he walked in earlier than expected. Everyone immediately became silent while I stood there holding the chalk. My heart was beating so fast. The teacher looked at the drawing, then looked at me. For a few seconds, nobody spoke. Surprisingly, instead of shouting, he smiled and said, “At least the artist made me look important.” The class burst into laughter. He asked me to clean the board and jokingly warned me to focus more on solving equations than drawing cartoons. After that day, my classmates kept calling me “the classroom artist.” Even now, whenever I remember that moment, I still laugh because it was embarrassing, funny, and unforgettable at the same time.
+conv098_2	That's hilarious 🤣🤣
+conv098_1	Ofcourse 🤣🤣
+conv098_1	Well, gotta go to the gym now
+conv098_1	We talk lera!
+conv098_1	Bye!
+conv098_2	Okay
+conv098_2	See you later, Tommy
+conv098_2	Hi Tommy
+conv098_2	Are you there?
+conv098_1	Good to have you back
+conv098_2	I'm sure you're back from the gym
+conv098_1	Yes, I am
+conv098_1	What have you been doing?
+conv098_2	Watching anime, solo leveling precisely 
+conv098_1	That's interesting 
+conv098_2	Just checking to see if this platform is still active 
+conv098_1	Lol
+conv098_1	Wishing we could be talking here all day
+conv098_2	Really?
+conv098_1	Sure
+conv098_1	Don't just know how exactly this platform works though 
+conv098_2	I don't know know either 
+conv098_2	It's not bad 
+conv098_2	So, what would you be doing later in the day
+conv098_1	I'll be talking my dogs out for a walk at the park...if you don't mind. You can join me
+conv098_2	Nah, i wouldn't. I'll definitely letcha know
+conv098_2	Come with sparky
+conv098_1	You know how wild sparky has become. So, I wouldn't let her out of her cage for now
+conv098_2	Haven't seen her in a while though 
+conv098_2	How's your parents 
+conv098_1	Mum's fine. Dad is still in the hospital 
+conv098_2	I'm really sorry bout dad's health, okay😞
+conv098_2	Next time you wanna go with mum to the hospital. I'm gonna join you guys
+conv098_1	That would be nice 
+conv098_1	Are you there?
+conv098_2	Yes, i am right here 
+conv098_1	Okay
+conv098_2	I'mma just go continue with my anime
+conv098_2	I call you over the phone later, okay 
+conv098_1	Okay
+conv098_1	Do have a great day
+conv098_1	Bye!
+conv098_2	Bye!!
